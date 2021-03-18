@@ -1,3 +1,4 @@
+```
 
 const players = require('.players')
 players.add(input); // anderson, jose... 
@@ -7,16 +8,23 @@ players.sort();
 const game = require('.game');
 game.setPlayers(players
 
-score.rounds.add([
+game.rounds.append(
 	{
-		order: 1,
-		category: country,
+		category: "country",
 		players: [
 			{ player: "jose", value: "itauna", score: 0 },
-			{ player: "jose", value: "itauna", score: 0 }
+			{ player: "joao", value: "brasil", score: 5 }
 		]
 	}
-]);
+);
+
+game.calculateScore()
+->
+[
+  { "player": "joao": score: 1},
+  { "player": "jose":=, score: 0 }
+]
+
 
 
 
@@ -39,3 +47,5 @@ cor
 score
 
 
+
+```
