@@ -1,4 +1,5 @@
 ```
+ci/cd
 
 const players = require('.players')
 players.add(input); // anderson, jose... 
