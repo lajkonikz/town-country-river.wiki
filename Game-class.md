@@ -94,3 +94,5 @@ which you will receive an ordered list with names and points. As follows:
   { name: 'Armanda', points: 5 }                       
 ]                                                      
 ```
+
+Check also the game unit test: https://github.com/lajkonikz/town-country-river/blob/miani-add-game/lambda/test/game_test.js
