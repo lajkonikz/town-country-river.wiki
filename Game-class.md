@@ -9,7 +9,7 @@ game.addPlayer('Armanda');
 ```
 
 You also can enchain the calls: 
-```
+```js
 let game = new Game()
       .addPlayer('Andersona')
       .addPlayer('Raquela')
