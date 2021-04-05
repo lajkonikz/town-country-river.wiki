@@ -37,7 +37,7 @@ Once all settings are done. Use the start method().
 
 At any moment, use `game.currentState` to check the currentState. You will receive the output below: 
 
-```json
+```js
 { category: 'color', player: 'Andersona', letter: 'q', roundId: 2 }
 ```
 
