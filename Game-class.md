@@ -43,7 +43,7 @@ At any moment, use `game.currentState` to check the currentState. You will recei
 
 If you need to check the round, use: `game.getRound(2)` and you will have it: 
 
-```json
+```js
 {                                                 
   round_id: 2,                                    
   category: 'color',                              
@@ -58,7 +58,7 @@ If you need to check the round, use: `game.getRound(2)` and you will have it:
 
 If you need to score a point to a player, use the `score` method. As below: 
 
-```json
+```js
 game.score(roundId, playerName, points);
 // Examples:
 // game.score(1, 'Armanda', 5);
@@ -87,7 +87,7 @@ game.getScoreboard();
 ```
 which you will receive an ordered list with names and points. As follows: 
 
-```json
+```js
 [                                                      
   { name: 'Andersona', points: 10 },                   
   { name: 'Raquela', points: 5 },                      
