@@ -59,10 +59,16 @@ If you need to check the round, use: `game.getRound(2)` and you will have it:
 If you need to score a point to a player, use the `score` method. As below: 
 
 ```js
-game.score(roundId, playerName, points);
+game.score(roundId, playerName, points, word);
 // Examples:
-// game.score(1, 'Armanda', 5);
-// game.score(game.currentState.roundId, game.currentState.player, 10);
+// game.score(1, 'Armanda', 5, 'brazil');
+// game.score(game.currentState.roundId, game.currentState.player, 10, 'brazil');
+```
+
+If for testing purposes you need to use repeated words in a row, disable the word check as:
+
+```js
+game.notValidateRecordedWords();
 ```
 
 In order to generate a json with the whole data use the method `dumps`: 
